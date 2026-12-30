@@ -1,0 +1,19 @@
+body {
+    display: flex;
+    height: 100vh;
+    
+}
+
+.left-image {
+    flex: 2;
+    background-image: url("panda_unsplash.jpg");
+    background-size: cover;
+    background-position: center;
+
+}
+
+.sign-up-form {
+    flex: 3;
+    display: flex;
+    flex-direction: column;
+}
