@@ -1,3 +1,19 @@
+html, body {
+    margin: 0;
+    padding: 0;
+}
+
+@font-face {
+    font-family: 'Chillax-Medium';
+    src: url(Chillax_Complete/Fonts/WEB/fonts/Chillax-Medium.woff2), 
+    url(Chillax_Complete/Fonts/WEB/fonts/Chillax-Medium.woff);
+}
+@font-face {
+    font-family: 'Chillax-Regular';
+    src: url(Chillax_Complete/Fonts/WEB/fonts/Chillax-Regular.woff2), 
+    url(Chillax_Complete/Fonts/WEB/fonts/Chillax-Regular.woff);
+}
+
 body {
     display: flex;
     height: 100vh;
@@ -17,3 +33,71 @@ body {
     display: flex;
     flex-direction: column;
 }
+
+.sign-up, .message, .submit-area {
+    flex: 1;
+}
+
+.message, .submit-area {
+    background-color: #91f0915c;
+}
+
+.sign-up {
+    box-shadow: 4px 4px 10px rgb(109, 108, 108), 4px -2px 8px rgb(109, 108, 108);
+    z-index: 1;
+}
+
+.submit-area {
+    padding: 2rem;
+}
+
+.field-row {
+    display: flex;
+    gap: 3rem;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.field-group {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+p {
+    margin: 4rem;
+    font-family: 'Chillax-Regular', fantasy, monospace;
+    font-size: x-large;
+}
+
+label {
+    margin-bottom: 6px;
+    font-family:'Chillax-Medium', fantasy, monospace;
+}
+
+input {
+    max-width: 12rem;
+}
+
+form {
+    padding: 4rem 6rem;
+    background-color: rgb(176, 210, 176);
+}
+
+button {
+    background-color: rgb(250, 202, 210);
+    border-radius: 10px;
+    font-weight: 800;
+    width: 14rem;
+    height: 3.5rem;
+    font-size: medium;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: rgb(74, 53, 53);
+    transition: background-color 0.4s;
+}
+
+button:hover {
+    /*filter: brightness(70%); */
+    background-color: rgb(233, 126, 144);
+}
+
