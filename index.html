@@ -9,6 +9,11 @@
 <body>
 
     <div class = "left-image">
+        <div class = "title-text">
+            The Pandamonium Association
+        </div>
+
+        <div class = 'panda-credit'>Photo by Smithsonian on Unsplash</div>
     </div>
 
     <div class = "sign-up-form">
@@ -19,47 +24,51 @@
              
         </div>
         <div class = "sign-up">
-            <form>
+            <form id="signup">
 
                 <div class = "field-row">
                     <div class = "field-group">
-                        <label for="first_name">First Name</label>
-                        <input type="text" id="first_name">
+                        <label for="first_name">*First Name</label>
+                        <input type="text" id="first_name" required>
                     </div>
                    
                     <div class = "field-group">
-                        <label for="last_name">Last Name</label>
-                        <input type="text" id="last_name">
+                        <label for="last_name">*Last Name</label>
+                        <input type="text" id="last_name" required>
                     </div>    
                 </div>
 
                 <div class = "field-row">
                     <div class = "field-group">
-                        <label for="email">Email</label>
-                        <input type="email" id="email">
+                        <label for="email">*Email</label>
+                        <input type="email" id="email" placeholder = 'rs@example.com' required>
                     </div>
                     <div class = "field-group">
-                        <label for="phone_number">Phone Number</label>
-                        <input type="text" id ="phone_number">
+                        <label for="phone_number">*Phone Number</label>
+                        <input type="text" id ="phone_number" 
+                        pattern = ^[\+]?[(]?[0-9]{3}[)]?[-\s\.]?[0-9]{3}[-\s\.]?[0-9]{4,6}$ 
+                        placeholder="626-222-3232" required>
                     </div>
                 </div>
                   
                 <div class = "field-row">
                     <div class = "field-group">
-                        <label for="password">Password</label>
-                        <input type="password" id="password">
+                        <label for="password">*Password</label>
+                        <input type="password" id="password" required>
                     </div>
                     <div class = "field-group">
-                        <label for="confirm_pw">Confirm Password</label>
-                        <input type="password" id="confirm_pw">
+                        <label for="confirm_pw">*Confirm Password</label>
+                        <input type="password" id="confirm_pw" required>
                     </div>
-                </div>
-            
+                </div>     
+                <div class = 'required-footnote'>*Required</div>    
             </form>
+            
         </div>
 
         <div class = 'submit-area'>
-            <button class = 'btn'>Create Account</button>
+            <button class = 'btn' type="submit" form="signup">Create Account</button>
+            <div class = 'login'>Already have an account? Log in.</div>
         </div>
     </div>
     
